@@ -1,0 +1,3 @@
+MagOD wiki
+
+Instructions
